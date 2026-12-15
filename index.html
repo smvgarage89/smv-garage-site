@@ -47,7 +47,7 @@ a{color:inherit;text-decoration:none}html{scroll-behavior:smooth;scroll-padding-
 </style>
 <header id="nav"><div class="w">
   <a class="lg" href="#top"><i>SMV</i>SMV <span>Garage</span></a>
-  <div class="mn"><a href="#top">Accueil</a><a href="#services">Services</a><a href="#garage">Le garage</a><a href="#avis">Avis</a><a href="#contact">Contact</a><a class="btn" href="tel:0621469432">☎ 06 21 46 94 32</a><button id="burger" aria-label="Menu">≡</button></div>
+  <div class="mn"><a href="#top">Accueil</a><a href="#services">Services</a><a href="#garage">Le garage</a><a href="#avis">Avis</a><a href="#contact">Contact</a><a class="btn" href="tel:+33621469432">☎ 06 21 46 94 32</a><button id="burger" aria-label="Menu">≡</button></div>
 </div>
 <nav id="drawer"><a href="#services">Services</a><a href="#garage">Le garage</a><a href="#photos">Photos</a><a href="#avis">Avis</a><a href="#contact">Contact</a></nav>
 </header>
@@ -75,7 +75,7 @@ a{color:inherit;text-decoration:none}html{scroll-behavior:smooth;scroll-padding-
     <div class="eye">Garage automobile à Sens</div>
     <h1>On explique.<span>Puis on répare.</span></h1>
     <p>Entretien, diagnostic et mécanique toutes marques, rue des Noués Bouchardes. Vous connaissez la panne et le prix avant qu'on touche à la voiture.</p>
-    <div class="ctas"><a class="btn" href="#contact">Demander un devis →</a><a class="btn g" href="tel:0621469432">☎ 06 21 46 94 32</a></div>
+    <div class="ctas"><a class="btn" href="#contact">Demander un devis →</a><a class="btn g" href="tel:+33621469432">☎ 06 21 46 94 32</a></div>
     <div class="mini"><b>★★★★★</b>4,9/5 sur <span class="nb">190</span> avis Google</div>
   </div>
   <div class="dial">
@@ -227,12 +227,12 @@ a{color:inherit;text-decoration:none}html{scroll-behavior:smooth;scroll-padding-
 .cta{padding:70px 0}
 .cta .w>div{position:relative;overflow:hidden;background:var(--red);color:#fff;border-radius:20px;padding:36px 34px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px}
 .cta h2{font-size:clamp(30px,4.6vw,44px)}.cta p{margin:6px 0 0}
-.cta em{position:absolute;right:20px;bottom:-34px;font:700 110px Oswald,sans-serif;font-style:normal;color:#ffffff14}
-.cta .btn{position:relative}
+.cta em{position:absolute;right:20px;bottom:-34px;font:700 110px Oswald,sans-serif;font-style:normal;color:#ffffff14;pointer-events:none;z-index:0}
+.cta .btn{position:relative;z-index:2}
 </style>
 <section class="cta" id="contact"><div class="w"><div>
   <div><h2>Un voyant ? Un bruit ?</h2><p>Appelez, on vous dit tout de suite si ça peut attendre.</p></div>
-  <a class="btn w2" href="tel:0621469432">☎ 06 21 46 94 32</a><em>SMV</em>
+  <a class="btn w2" href="tel:+33621469432">☎ 06 21 46 94 32</a><em>SMV</em>
 </div></div></section>
 
 <style>
@@ -254,7 +254,7 @@ footer .bt{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;bo
   </div>
   <div class="bt"><span>© 2026 SMV Garage · Garage automobile à Sens (89)</span><span>smvgarage89@gmail.com</span></div>
 </div></footer>
-<div class="bar"><a class="btn" href="tel:0621469432">☎ Appeler</a><a class="btn g" href="#contact">Devis</a></div>
+<div class="bar"><a class="btn" href="tel:+33621469432">☎ Appeler</a><a class="btn g" href="#contact">Devis</a></div>
 
 <script>
 {
@@ -274,7 +274,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 document.querySelectorAll('.nb').forEach(e=>e.textContent=NB_AVIS);
 
 const svc=[['💧','Entretien<br>&amp; révision','Vidange, filtres, niveaux, révision constructeur.'],['🖥','Diagnostic','Voyant allumé, codes défaut, panne difficile à trouver.'],['◎','Freins &amp; pneus','Plaquettes, disques, pneus neufs ou d\'occasion.'],['🔧','Mécanique','Embrayage, distribution, suspension, après accident.']];
-document.getElementById('cards').innerHTML=svc.map(s=>`<div><i>${s[0]}</i><h3>${s[1]}</h3><p>${s[2]}</p><a href="tel:0621469432">Détails →</a></div>`).join('');
+document.getElementById('cards').innerHTML=svc.map(s=>`<div><i>${s[0]}</i><h3>${s[1]}</h3><p>${s[2]}</p><a href="tel:+33621469432">Détails →</a></div>`).join('');
 
 document.getElementById('rv').innerHTML=AVIS.map(a=>`<article><div class="st">★★★★★</div><p>${esc(a.t)}</p><div class="who"><i>${esc(a.n[0])}</i><div>${esc(a.n)}<span>Avis Google · ${esc(a.s)} · ${esc(a.d)}</span></div></div></article>`).join('');
 
